@@ -1,0 +1,58 @@
+@font-face { font-family: "Menuet"; src: url("Menuet.ttf") 
+format("truetype"); font-style: normal; font-weight: normal; }
+@font-face { font-family: "Plumb"; src: url("Plumb.ttf") 
+format("truetype"); font-style: normal; font-weight: normal; }  
+body { 
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+background: radial-gradient(ellipse at bottom, #0d1d31 0%, #0c0d13 100%);
+overflow: hidden;
+}
+/* #exampleModal{width: 60%;} */
+#exampleModalLabel{ margin-left: 13rem;}
+.modal-content{width: 100%; z-index: 4;}
+.overlay{z-index: 7;}
+.btn{margin: .2rem; z-index: 2; 
+font-family: "Menuet"; 
+font-size: 28px;
+}
+.btn:hover{color: blue;}
+.sml{ font-size: 20px; 
+color: green;
+align-items: center;
+}
+h5{text-align: center;
+font-family: "Menuet";
+color: blueviolet;
+font-size: 28px;
+}
+p{font-size: 1.5rem; font-family: "Plumb";}
+.blkperev{
+background-color: greenyellow;
+margin: .3rem;
+padding: .4rem;
+border: 1px solid blueviolet;
+border-radius: 1rem;
+}
+.mxkp{
+color: wheat;
+position: absolute; 
+}
+.poloz1{
+top: 20%;
+left: 15%;
+}
+.poloz2{
+top: 20%;
+right: 20%;
+}
+.poloz3{
+bottom: 20%;
+left: 15%;
+}
+.poloz4{
+bottom: 20%;
+right: 15%;
+}
