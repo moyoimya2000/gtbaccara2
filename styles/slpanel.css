@@ -1,0 +1,67 @@
+.overlaysl { z-index: 8;
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #cef4ce;
+    overflow-x: hidden;
+    transition: 1.5s;
+}
+.overlaysl-content {
+    position: relative;
+    top: 1%;
+    width: 99%;
+    text-align: center;
+}
+.overlaysl a {
+    /* padding: 10px; */
+    text-decoration: none;
+    font-size: 40px;
+    display: block;
+    transition: 0.3s;
+}
+.overlaysl a:hover,
+.overlaysl a:focus {
+    color: green;
+}
+.overlaysl .closebtn { z-index: 9;
+    position: absolute;
+    top: 2px;
+    right: 8px;
+    font-size: 60px;
+}
+
+.overlaysp { z-index: 8;
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    right: 0;
+    background-color: #bad4ef;
+    overflow-x: hidden;
+    transition: 1.5s;
+}
+.overlaysp-content {
+    position: relative;
+    top: 1%;
+    width: 99%;
+    text-align: center;
+}
+.overlaysp a {
+    /* padding: 10px; */
+    text-decoration: none;
+    font-size: 40px;
+    display: block;
+    transition: 0.3s;
+}
+.overlaysp a:hover,
+.overlaysp a:focus {
+    color: green;
+}
+.overlaysp .closebtn { z-index: 9;
+    position: absolute;
+    top: 2px;
+    right: 8px;
+    font-size: 60px;
+}

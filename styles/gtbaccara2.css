@@ -36,23 +36,31 @@ padding: .4rem;
 border: 1px solid blueviolet;
 border-radius: 1rem;
 }
+img{
+float: right;
+width: 30%;
+height: auto;
+margin-left: 5px;
+border: 5px solid blue;
+}
 .mxkp{
 color: wheat;
 position: absolute; 
+animation: 15s in-out-2 infinite;
 }
 .poloz1{
 top: 20%;
-left: 15%;
+left: 10%;
 }
 .poloz2{
 top: 20%;
-right: 20%;
+right: 15%;
 }
 .poloz3{
 bottom: 20%;
-left: 15%;
+left: 10%;
 }
 .poloz4{
 bottom: 20%;
-right: 15%;
+right: 10%;
 }
